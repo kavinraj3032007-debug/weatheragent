@@ -1,0 +1,13 @@
+@"
+.env
+__pycache__/
+*.pyc
+*.eml
+"@ | Out-File -Encoding utf8 .gitignore
+
+@"
+GROQ_API_KEY="your_groq_api_key_here"
+SENDER_EMAIL="your_email@gmail.com"
+GMAIL_APP_PASSWORD="your_16_char_app_password"
+RECEIVER_EMAIL="receiver_email@gmail.com"
+"@ | Out-File -Encoding utf8 .env.example
